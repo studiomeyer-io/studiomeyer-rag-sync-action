@@ -116,7 +116,7 @@ export class McpClient {
     const result = object(await this.rpc('initialize', {
       protocolVersion: PROTOCOL_VERSION,
       capabilities: {},
-      clientInfo: { name: 'studiomeyer-rag-sync-action', version: '1.0.0' },
+      clientInfo: { name: 'studiomeyer-rag-sync-action', version: '1.0.1' },
     }), 'initialize result');
     if (typeof result.protocolVersion !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(result.protocolVersion)) {
       throw new Error('Invalid MCP initialize protocol version.');
